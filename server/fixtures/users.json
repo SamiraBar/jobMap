@@ -1,0 +1,8 @@
+[
+  { "name": "Айдан Бекова", "email": "aidan@mail.com", "password": "pass1234", "role": "candidate", "city": "Бишкек", "skills": ["React", "JavaScript", "CSS"], "phone": "+996 700 111 222" },
+  { "name": "Темир Асанов", "email": "temir@mail.com", "password": "pass1234", "role": "candidate", "city": "Ош", "skills": ["Python", "Django", "SQL"], "phone": "+996 700 333 444" },
+  { "name": "Нурзат Мамытова", "email": "nurzat@mail.com", "password": "pass1234", "role": "candidate", "city": "Бишкек", "skills": ["UI/UX", "Figma", "Photoshop"], "phone": "+996 700 555 666" },
+  { "name": "Кайрат Жумалиев", "email": "kairat@mail.com", "password": "pass1234", "role": "employer", "city": "Бишкек" },
+  { "name": "Гүлнара Султанова", "email": "gulnara@mail.com", "password": "pass1234", "role": "employer", "city": "Ош" },
+  { "name": "Алмаз Токтосунов", "email": "almaz@mail.com", "password": "pass1234", "role": "employer", "city": "Бишкек" }
+]

@@ -1,0 +1,99 @@
+[
+  {
+    "title": "Frontend Developer",
+    "company": "TechBishkek",
+    "description": "Разрабатываем современные веб-приложения. Ищем опытного React разработчика. Опыт от 2 лет, знание TypeScript приветствуется.",
+    "city": "Бишкек",
+    "salary": 80000,
+    "tags": ["React", "JavaScript", "TypeScript"],
+    "employerIndex": 0,
+    "coordinates": { "lat": 42.8746, "lng": 74.5698 }
+  },
+  {
+    "title": "Backend Python Developer",
+    "company": "DataOsh",
+    "description": "Компания занимается анализом данных и ML. Нужен Python бэкенд-разработчик со знанием Django/FastAPI.",
+    "city": "Ош",
+    "salary": 70000,
+    "tags": ["Python", "Django", "SQL"],
+    "employerIndex": 1,
+    "coordinates": { "lat": 40.5283, "lng": 72.7985 }
+  },
+  {
+    "title": "UI/UX Designer",
+    "company": "CreativeStudio",
+    "description": "Ищем дизайнера для работы над мобильными и веб-приложениями. Портфолио обязательно.",
+    "city": "Бишкек",
+    "salary": 60000,
+    "tags": ["Figma", "UI/UX", "Design"],
+    "employerIndex": 2,
+    "coordinates": { "lat": 42.8800, "lng": 74.6100 }
+  },
+  {
+    "title": "Full Stack Developer",
+    "company": "TechBishkek",
+    "description": "Работа над SaaS продуктом. Node.js + React. Гибкий график, частичная удалёнка.",
+    "city": "Бишкек",
+    "salary": 100000,
+    "tags": ["Node.js", "React", "MongoDB"],
+    "employerIndex": 0,
+    "coordinates": { "lat": 42.8700, "lng": 74.5900 }
+  },
+  {
+    "title": "Mobile Developer (React Native)",
+    "company": "AppOsh",
+    "description": "Разработка мобильных приложений под iOS и Android. React Native, опыт от 1 года.",
+    "city": "Ош",
+    "salary": 75000,
+    "tags": ["React Native", "Mobile", "JavaScript"],
+    "employerIndex": 1,
+    "coordinates": { "lat": 40.5350, "lng": 72.8050 }
+  },
+  {
+    "title": "DevOps Engineer",
+    "company": "CloudKG",
+    "description": "Настройка CI/CD, Docker, Kubernetes. Опыт работы с облаками (AWS/GCP).",
+    "city": "Бишкек",
+    "salary": 120000,
+    "tags": ["DevOps", "Docker", "Kubernetes"],
+    "employerIndex": 2,
+    "coordinates": { "lat": 42.8650, "lng": 74.5750 }
+  },
+  {
+    "title": "QA Engineer",
+    "company": "TechBishkek",
+    "description": "Ручное и автоматизированное тестирование. Знание Selenium, Cypress. Опыт от 1 года.",
+    "city": "Бишкек",
+    "salary": 55000,
+    "tags": ["QA", "Testing", "Selenium"],
+    "employerIndex": 0
+  },
+  {
+    "title": "Data Analyst",
+    "company": "DataOsh",
+    "description": "Анализ данных, построение отчётов, SQL. Excel/Power BI.",
+    "city": "Ош",
+    "salary": 50000,
+    "tags": ["SQL", "Excel", "Analytics"],
+    "employerIndex": 1
+  },
+  {
+    "title": "Project Manager",
+    "company": "CreativeStudio",
+    "description": "Управление проектами в IT. Scrum/Kanban, коммуникация с командой и клиентами.",
+    "city": "Бишкек",
+    "salary": 90000,
+    "tags": ["Management", "Scrum", "Agile"],
+    "employerIndex": 2,
+    "coordinates": { "lat": 42.8720, "lng": 74.6200 }
+  },
+  {
+    "title": "Systems Administrator",
+    "company": "CloudKG",
+    "description": "Администрирование Linux серверов, сетевое оборудование, безопасность.",
+    "city": "Бишкек",
+    "salary": 65000,
+    "tags": ["Linux", "Networking", "Security"],
+    "employerIndex": 2
+  }
+]
